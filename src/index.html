@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- CSP via meta: funciona também em hospedagens estáticas sem controle de headers (ex.: GitHub Pages) -->
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+  <meta name="referrer" content="no-referrer">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calc" aria-label="Calculadora">
+    <div class="screen" aria-live="polite">
+      <div id="expr" class="expr">0</div>
+      <div id="result" class="result"></div>
+    </div>
+    <div class="keys">
+      <button data-key="C" class="fn">C</button>
+      <button data-key="(" class="fn">(</button>
+      <button data-key=")" class="fn">)</button>
+      <button data-key="/" class="op" aria-label="dividir">÷</button>
+
+      <button data-key="7">7</button>
+      <button data-key="8">8</button>
+      <button data-key="9">9</button>
+      <button data-key="*" class="op" aria-label="multiplicar">×</button>
+
+      <button data-key="4">4</button>
+      <button data-key="5">5</button>
+      <button data-key="6">6</button>
+      <button data-key="-" class="op" aria-label="subtrair">−</button>
+
+      <button data-key="1">1</button>
+      <button data-key="2">2</button>
+      <button data-key="3">3</button>
+      <button data-key="+" class="op" aria-label="somar">+</button>
+
+      <button data-key="0">0</button>
+      <button data-key=".">.</button>
+      <button data-key="⌫" class="fn" aria-label="apagar">⌫</button>
+      <button data-key="=" class="eq">=</button>
+
+      <button data-key="^" class="fn" aria-label="potência">^</button>
+      <button data-key="%" class="fn" aria-label="resto da divisão">%</button>
+    </div>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
