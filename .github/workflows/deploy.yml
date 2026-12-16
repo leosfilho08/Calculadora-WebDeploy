@@ -39,7 +39,7 @@ jobs:
         with:
           path: dist
       - id: deploy
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
 
   # 2) Imagem Docker → GitHub Container Registry (para rodar em qualquer servidor/nuvem)
   image:
